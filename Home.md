@@ -1,0 +1,8 @@
+This wiki provides general information on maze solving techniques in Python.
+
+The original implementation is by [Dr Mike Pound](http://www.cvl.cs.nott.ac.uk/people/michael-pound.html) to
+support the [Maze Solving](https://youtu.be/rop0W4QDOUI) video on the [Computerphile](https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA) YouTube channel
+
+
+
+
