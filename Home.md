@@ -5,8 +5,8 @@ support the [Maze Solving](https://youtu.be/rop0W4QDOUI) video on the [Computerp
 
 The code provides examples of maze solving using a variety of algorithms, including:
 
-* A*  [Wikipedia page](https://en.wikipedia.org/wiki/A*_search_algorithm), [YouTube video](https://youtu.be/ySN5Wnu88nE)
-* Dijkstra  [Wikipedia page](https://en.wikipedia.org/wiki/Dijkstra's_algorithm), [YouTube video](https://youtu.be/GazC3A4OQTE)
+* A*. See also: [Wikipedia page](https://en.wikipedia.org/wiki/A*_search_algorithm), [YouTube video](https://youtu.be/ySN5Wnu88nE)
+* Dijkstra. See Also: [Wikipedia page](https://en.wikipedia.org/wiki/Dijkstra's_algorithm), [YouTube video](https://youtu.be/GazC3A4OQTE)
 * Depth first traversal
 * Breadth first traversal
 * Left turn (a trivial approach)
