@@ -11,7 +11,7 @@ The code provides examples of maze solving using a variety of algorithms, includ
 * Breadth first traversal
 * Left turn (a trivial approach)
 
-
+If you're interested in sharing enhancements, consider making a fork and mentioning it on the [forks page](https://github.com/mikepound/mazesolving/wiki/Forks).
 
 
 
