@@ -11,6 +11,8 @@ The code provides examples of maze solving using a variety of algorithms, includ
 * Breadth first traversal
 * Left turn (a trivial approach)
 
+There is a Python interface to the Daedalus maze generation software called [pydaedalus](https://github.com/wroberts/pydaedalus), available on PyPI.
+
 If you're interested in sharing enhancements, consider making a fork and mentioning it on the [forks page](https://github.com/mikepound/mazesolving/wiki/Forks).
 
 
